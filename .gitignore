@@ -1,0 +1,22 @@
+# root
+node_modules/
+.env
+
+# frontend
+frontend/node_modules/
+frontend/.env
+frontend/dist
+frontend/build
+
+# admin
+admin/node_modules/
+admin/.env
+admin/dist
+admin/build
+
+# backend
+backend/node_modules/
+backend/.env
+
+# misc
+.DS_Store
